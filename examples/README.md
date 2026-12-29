@@ -1,6 +1,6 @@
 # 测试图原件
 
-五张 PNG 展示同一绘图流程在不同图种中的表现。可以在[项目首页](../README.md#gallery)连贯阅读，也可单独查看原图。
+**本目录的八张图均使用本项目的 [Blender + Photoshop 科研绘图 Skill](../skills/blender-ps-scientific-illustration-skill/SKILL.md) 测试绘制。** 可以在[项目首页](../README.md#gallery)连贯阅读，也可单独查看原图。
 
 | 文件 | 图种 | 像素 |
 | --- | --- | ---: |
@@ -9,5 +9,8 @@
 | [煤液化沥青成孔 · 三维示意](pore-formation-schematic.png) | 机理假设 | 1536 × 784 |
 | [煤液化沥青成孔 · 精细建模](pore-formation-detailed.png) | 机理假设 | 2688 × 1456 |
 | [沥青基碳纤维及其衍生材料](pitch-carbon-fibers-toc.png) | 综述 TOC | 1600 × 1088 |
+| [活性炭超细纤维与空气净化](pacuf-air-filtration.png) | 制备、口罩滤层、颗粒捕集与甲苯吸附 | 1544 × 1019 |
+| [富硫沥青基碳纳米纤维储钠](sulfur-doped-sodium-storage.png) | 制备、孔壁结构、储钠机理与电池放电 | 2480 × 974 |
+| [负载碳酸钠的活性炭纤维与硫化氢氧化](activated-carbon-h2s-oxidation.png) | 制备与孔壁反应机理假设 | 4000 × 2160 |
 
 这些测试图由项目维护者提供，用于展示和讨论绘图效果。图片未按仓库的 MIT 许可证另行授权。若需将原图用于论文、转载或商业项目，请先联系维护者并核对相应权利。示意图中的模型和箭头不能替代实际数据与论文证据。
