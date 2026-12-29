@@ -1,4 +1,4 @@
 interface:
   display_name: "blender+ps科研绘图skill"
-  short_description: "先选示意图样式来源，再选布局和建模方式，用 Blender 和 Photoshop 精修"
-  default_prompt: "用 $blender-ps-scientific-illustration-skill 绘图。中文沟通，图内英文。新图依次处理样式来源、布局和建模，只问未定项，每次一项。已确认的不再问，局部修改只改指定部分。参考图默认借鉴画风和建模质感，按本题独立设计。小样确认后直接精修。"
+  short_description: "收到参考图先讲科学路线，由用户选择参考原图风格和布局或独立构图"
+  default_prompt: "用 $blender-ps-scientific-illustration-skill 绘图。中文沟通，图内默认英文。收到参考图先讲科学路线。新绘或重绘先问 1 按参考图的风格和布局画，还是 2 按科学路线画并另找文献。两条路径都默认保留用于表达科学内容的显微图等微观结构图像。等答复后先单独确认布局，再单独确认建模。构图可组合，示意图默认统一画风。位图试色，定稿后再渲染调色。已明确的不重复问。"
