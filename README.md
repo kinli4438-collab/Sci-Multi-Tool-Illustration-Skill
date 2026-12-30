@@ -87,9 +87,9 @@
 
 ### 08　负载碳酸钠的活性炭纤维与硫化氢氧化
 
-上排展示熔融纺丝、稳定化、碳化、KOH 活化和 Na₂CO₃ 浸渍。下排放大孔壁，展示所提出的 H₂S 氧化机理，标出单质硫与硫酸根的形成路径，以及氧气活化和位点再生过程。
+图中展示了 H₂S 在负载 Na₂CO₃ 的活性炭纤维孔壁上可能经历的氧化过程。金色和红色箭头分别指向单质硫和硫酸根。下方的实线表示氧气活化，虚线表示位点再生。
 
-[![负载碳酸钠的活性炭纤维制备与孔壁上的硫化氢氧化路径示意](examples/activated-carbon-h2s-oxidation.png)](examples/activated-carbon-h2s-oxidation.png)
+[![负载碳酸钠的活性炭纤维孔壁上的硫化氢氧化与位点再生示意图](examples/activated-carbon-h2s-oxidation.png)](examples/activated-carbon-h2s-oxidation.png)
 
 <a id="atlas"></a>
 
