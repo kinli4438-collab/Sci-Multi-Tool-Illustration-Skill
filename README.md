@@ -79,9 +79,9 @@
 
 ### 07　富硫沥青基碳纳米纤维的制备与储钠
 
-从静电纺丝、预氧化、硫化到碳化，沿纤维剖面放大到掺硫孔壁。下方依次展示表面吸附、缺陷吸附与硫的氧化还原反应、层间嵌入。右侧示意电池放电时离子和电子的移动方向。
+上方展示静电纺丝、预氧化、硫化和碳化过程。两处放大图分别标出复合纤维中的 PMMA 区域和碳化后的轴向孔。右下方并排对比两种纤维中钠离子的扩散路径与碳层间距，左下方展示全电池放电时钠离子和电子的移动方向。
 
-[![富硫碳纳米纤维的轴向孔、孔壁储钠机理和电池放电示意](examples/sulfur-doped-sodium-storage.png)](examples/sulfur-doped-sodium-storage.png)
+[![富硫沥青基碳纳米纤维的制备、轴向孔与碳层间距对照及全电池放电示意](examples/sulfur-doped-sodium-storage.png)](examples/sulfur-doped-sodium-storage.png)
 
 <a id="h2s-oxidation"></a>
 
