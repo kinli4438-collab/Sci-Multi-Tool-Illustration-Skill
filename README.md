@@ -2,6 +2,12 @@
 
 按用户选定的画风自动选择绘图软件。纯平面优先用 Illustrator，伪三维和三维用 Blender 建模渲染。适合机理图、制备流程图、研究型论文图文摘要（GA）和综述 TOC 图。
 
+**[下载 Skill v1.7.0](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.7.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看新增的四张图](#feni-acf-4np-reduction)　·　[更新说明](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/tag/v1.7.0)
+
+**局部可以反复改。** 保留已确认的布局、配色和模型，只重做受影响的部分。每轮沿用已有记录，按需查阅相关小节和原图，减少重复读入大图和长文。改动处看前后对照，交付前检查整图，确认其他区域没有误改。[查看局部改稿方法](skills/blender-ps-scientific-illustration-skill/references/revisions.md)
+
+**第一张小样就画好箭头。** 主流程、分支和局部小箭头都要根据起点和终点设计走向、宽窄、箭肩、端头与配色。首次展示前逐支检查，不用默认箭头占位。化学反应和电子转移等规范符号保留原意。[查看箭头设计细则](skills/blender-ps-scientific-illustration-skill/references/arrows.md)
+
 **直接说想说明什么，或发来已有材料。** 不用先选图种和内容来源。能从资料里读出的信息直接采用。只有缺少关键事实、会改变图意时，才追问具体内容。
 
 **收到参考图，先讲科学路线。** 无论图种或使用者，首次来图、补图和更换参考图时，都先说明研究对象、关键关系、变化与结果，区分观察、解释和待核实信息。只要求描述时，到此为止。
@@ -37,19 +43,21 @@
 
 **独立构图时对照三篇文献。** 需要独立设计布局时，把三幅文献原图 A、B、C 排进同一张总览图，每幅用一句话说明这套排法。三套布局并排比较，只选一套。示意部分默认统一画风，参考图建模以一幅图为主。选第一种方式则围绕指定参考图确认布局，无需改用三篇论文。两种方式均按研究证据核实材料和机理。
 
-**[下载 Skill v1.6.0](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.6.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看七步流程图](docs/workflow.pdf)　·　[八张测试图](#gallery)　·　[三册 PDF 图集](#atlas)　·　[查看 Skill 全文](skills/blender-ps-scientific-illustration-skill/SKILL.md)
+[查看七步流程图](docs/workflow.pdf)　·　[十二张测试图](#gallery)　·　[三册 PDF 图集](#atlas)　·　[查看 Skill 入口和分项说明](skills/blender-ps-scientific-illustration-skill/SKILL.md)
 
 > **实测感受**
 >
 > 机理图和制备流程图的效果比较好，尤其适合展示剖面、结构变化和传递路径。综述 TOC 图稍弱，应用类别多时容易显得拥挤，通常需要再调整主次、间距和留白。
 >
-> **比较吃 token。** 文献检索、逐图核对、查看渲染小样和反复修改都会增加消耗。这组图在 Codex **持续模式（`persistent`）** 下完成，测试机器的默认推理强度为 **极高（`xhigh`）**。这是本次使用环境，Skill 本身不强制指定推理档位。想控制消耗，可以先只做文献对照，选定一套构图和画法后再出一版小样。
+> **关于 token 消耗。** 文献检索、逐图核对、查看渲染小样和反复修改都会增加消耗。早期测试在 Codex **持续模式（`persistent`）** 下完成，测试机器的默认推理强度为 **极高（`xhigh`）**。这是本次使用环境，Skill 本身不强制指定推理档位。新版会按需读取材料并复用已确认的结果。实际消耗随任务和修改范围变化。
 
 <a id="gallery"></a>
 
-## 八张测试图
+## 十二张测试图
 
-**以下八张图均使用本项目的 Blender + Photoshop 科研绘图 Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
+**以下十二张图均使用本项目的 Blender + Photoshop 科研绘图 Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
+
+**本次新增**　[09 Fe/Ni 催化还原](#feni-acf-4np-reduction)　·　[10 液流电池电极](#nwcf-flow-battery)　·　[11 碳纤维与石蜡储热](#carbon-fiber-paraffin-network)　·　[12 锂硫电池正极](#porous-carbon-fiber-sulfur-cathode)
 
 [空气过滤与吸附](#pacuf)　·　[碳纳米纤维储钠](#sodium-storage)　·　[硫化氢氧化](#h2s-oxidation)　·　[查看全部原图和尺寸](examples/README.md)
 
@@ -107,6 +115,38 @@
 
 [![负载碳酸钠的活性炭纤维孔壁上的硫化氢氧化与位点再生示意图](examples/activated-carbon-h2s-oxidation.png)](examples/activated-carbon-h2s-oxidation.png)
 
+<a id="feni-acf-4np-reduction"></a>
+
+### 09　Fe/Ni 负载活性炭纤维催化还原 4-硝基苯酚
+
+左侧展示煤焦油沥青基活性炭纤维的浸渍、水热处理和煅烧过程。中间从单根纤维放大到碳层，分别标出 4-硝基苯酚（4-NP）接近表面和孔内位点的路径。右侧展示 4-NP 还原为 4-氨基苯酚（4-AP）的过程。
+
+[![Fe/Ni 负载活性炭纤维的制备、表面和孔内位点及 4-NP 还原反应](examples/feni-acf-4np-reduction.png)](examples/feni-acf-4np-reduction.png)
+
+<a id="nwcf-flow-battery"></a>
+
+### 10　沥青基非织造碳纤维电极的制备与润湿
+
+上排从中间相沥青熔喷成网开始，经过空气稳定化和碳化得到非织造碳纤维。下方的拆解图标出电极、流场板和离子交换膜的位置。右侧上下两幅图对比高锰酸钾处理前后的润湿情况。蓝色箭头表示电解液铺展，紫红色虚线表示电子传输。
+
+[![沥青基非织造碳纤维的制备、液流电池装配及高锰酸钾处理前后的润湿对照](examples/nwcf-flow-battery.png)](examples/nwcf-flow-battery.png)
+
+<a id="carbon-fiber-paraffin-network"></a>
+
+### 11　碳桥连接的碳纤维网络与石蜡相变储热
+
+上排从水系浆料开始，展示过滤、成型与干燥，以及酚醛树脂在纤维交点处的熔融和固化。沿右侧箭头转到下排，从右往左看碳化形成的碳桥、熔融石蜡真空浸渍和冷却。左下角放大纤维交点，标出面内热流路径和石蜡熔化吸热。
+
+[![酚醛树脂碳化形成碳桥、石蜡填充碳纤维网络与面内传热](examples/carbon-fiber-paraffin-network.png)](examples/carbon-fiber-paraffin-network.png)
+
+<a id="porous-carbon-fiber-sulfur-cathode"></a>
+
+### 12　多孔碳纤维载硫与锂硫电池放电过程
+
+上排展示煤焦油沥青纺丝液经静电纺丝、空气稳定化、碳化和 KOH 活化制成多孔碳纤维的过程。右侧展示载硫后的纤维和孔内的硫分布。下排从右向左展示放电时单质硫（S₈）经可溶性多硫化锂转化为固态 Li₂S₂ 和 Li₂S 的示意过程。
+
+[![煤焦油沥青基多孔碳纤维的制备、载硫和放电时孔内硫物种的变化](examples/porous-carbon-fiber-sulfur-cathode.png)](examples/porous-carbon-fiber-sulfur-cathode.png)
+
 <a id="atlas"></a>
 
 ## 三册 PDF 图集
@@ -125,7 +165,7 @@
 
 ## 在 Codex 中使用
 
-1. 下载 [Skill v1.6.0 安装包](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.6.0/blender-ps-scientific-illustration-skill.zip) 并解压。也可以直接使用仓库里的 [Skill 文件夹](skills/blender-ps-scientific-illustration-skill/)。文献图集可按需下载。
+1. 下载 [Skill v1.7.0 安装包](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.7.0/blender-ps-scientific-illustration-skill.zip) 并解压。也可以直接使用仓库里的 [Skill 文件夹](skills/blender-ps-scientific-illustration-skill/)。文献图集可按需下载。
 2. 将解压出的 `blender-ps-scientific-illustration-skill` 文件夹放到项目的 `.agents/skills/` 目录中。希望跨项目使用时，可放到用户主目录的 `.agents/skills/`。请确认文件夹里能直接看到 `SKILL.md`。详见 [Codex 官方说明](https://developers.openai.com/codex/skills/)。
 3. 在 Codex 中输入下面这段话。把主题和研究内容替换成自己的即可。
 
@@ -151,9 +191,9 @@
 | 02　确定视觉依据 | 按四方面匹配度筛选整图与局部参考。独立构图另找三篇文献，单选一套布局。重开时四项各自查图，每幅只说可借鉴的画法。 |
 | 03　分轮确认 | 依次确认构图布局、建模感、示意图表达方式、示意图设计。聊天和问题框同等有效，只补未定项。 |
 | 04　核实材料画法与配色 | 对照原文复核形态、分布、连接和图例。分析整体视觉关系，按信息含义和辨识度配色。 |
-| 05　制作小样 | 按画风选工具。指定参考质感时先看局部或组合小样，确认后再画整图。与适用参考同宽对照，检查没有擅加显微图或数据图。 |
+| 05　制作小样 | 从首稿起逐支设计箭头。指定参考质感时先看局部或组合小样，确认后再画整图。与适用参考同宽对照，检查没有擅加显微图或数据图。 |
 | 06　绘制与合成 | 纯平面优先用 Illustrator，伪三维和三维用 Blender 建模渲染。混合图按部位制作，文字、图例和箭头保持可编辑。 |
-| 07　核对与交付 | 按指定格式交付。矢量图默认保留可编辑 .ai 和成品 PNG。需要交付 Blender 工程时才按批归档。 |
+| 07　核对与交付 | 局部修改后叠图复核，按指定格式交付。矢量图默认保留可编辑 .ai 和成品 PNG。需要交付 Blender 工程时才按批归档。 |
 
 **示意图设计可以借鉴，绘制时会主动微调局部。** 选定设计后，保留整体方案与科学关系，自行调整局部取景、细节取舍或非关键构件的画法。无需你再指定改哪里。小样和交付前并排对照，忽略文字与颜色后仍应看得出区别。不为求差异改动材料形貌、工艺关系或实测图。详见[示意图设计与复查](skills/blender-ps-scientific-illustration-skill/references/04-layouts.md)。
 
@@ -197,6 +237,9 @@
 - [布光与分层合成](skills/blender-ps-scientific-illustration-skill/references/compositing.md)　锁定机位、控制高光、分离接触影、处理遮罩与可编辑标注。
 - [常见绘图问题](skills/blender-ps-scientific-illustration-skill/references/recipes.md)　检查薄膜剥离、颗粒内部、局部取样、装置光路和多状态对照。
 
+- [可编辑箭头](skills/blender-ps-scientific-illustration-skill/scripts/flow_arrow.jsx)　用 Illustrator 绘制可调整的流程箭头。
+- [改稿对照](skills/blender-ps-scientific-illustration-skill/scripts/revision_proof.py)　对比两版图像，检查指定区域以外是否有像素变化。
+
 ## 许可
 
-Skill、辅助脚本和项目自编说明采用 [MIT 许可证](LICENSE)。[八张测试图](examples/README.md)均使用本 Skill 测试绘制，图片的使用说明见示例目录。第三方论文图件的署名和使用条件见[逐图索引](atlas/sources.csv)，不随代码改授 MIT 许可。
+Skill、辅助脚本和项目自编说明采用 [MIT 许可证](LICENSE)。[十二张测试图](examples/README.md)均使用本 Skill 测试绘制，图片的使用说明见示例目录。第三方论文图件的署名和使用条件见[逐图索引](atlas/sources.csv)，不随代码改授 MIT 许可。
