@@ -51,7 +51,7 @@
 
 **独立构图时对照三篇文献。** 需要独立设计布局时，把三幅文献原图 A、B、C 排进同一张总览图，每幅用一句话说明这套排法。三套布局并排比较，只选一套。示意部分默认统一画风，参考图建模以一幅图为主。选第一种方式则围绕指定参考图确认布局，无需改用三篇论文。两种方式均按研究证据核实材料和机理。
 
-[查看七步流程图](docs/workflow.pdf)　·　[十四张测试图](#gallery)　·　[三册 PDF 图集](#atlas)　·　[查看 Skill 入口和分项说明](skills/blender-ps-scientific-illustration-skill/SKILL.md)
+[查看七步流程图](docs/workflow.pdf)　·　[二十一张测试图](#gallery)　·　[三册 PDF 图集](#atlas)　·　[查看 Skill 入口和分项说明](skills/blender-ps-scientific-illustration-skill/SKILL.md)
 
 > **实测感受**
 >
@@ -61,23 +61,29 @@
 
 <a id="gallery"></a>
 
-## 十四张测试图
+## 二十一张测试图
 
-**以下十四张图均使用 Sci Multi-Tool Illustration Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
+**以下二十一张图均使用 Sci Multi-Tool Illustration Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
 
-**本次新增**　[14　改性环氧树脂中的电子捕获与界面作用](#fpmep-fg-epoxy)
+**本次新增**　[15 硅橡胶屏蔽与导热](#silicone-shielding-heat-transfer)　·　[16 索氏抽提](#coal-tar-pitch-soxhlet)　·　[17 氧转移循环](#h2s-oxygen-transfer-cycle)　·　[18 同轴碳纳米纤维](#coaxial-carbon-nanofiber-electrode)
 
-[13　FusionRegister 可见光与红外图像融合配准](#fusionregister)
+[19 铜钴磷化物](#cuco-phosphide-carbon-fibers)　·　[20 微型压力传感器](#pitch-fiber-pressure-sensor)　·　[21 定向散热封面](#directional-heat-transfer-cover)
+
+**配色更新**　[01 碳纤维导热垫](#thermal-interface-pad)　·　[06 空气净化](#pacuf)　·　[08 硫化氢氧化](#h2s-oxidation)
+
+[13 FusionRegister 可见光与红外图像融合配准](#fusionregister)　·　[14 改性环氧树脂中的电子捕获与界面作用](#fpmep-fg-epoxy)
 
 [09 Fe/Ni 催化还原](#feni-acf-4np-reduction)　·　[10 液流电池电极](#nwcf-flow-battery)　·　[11 碳纤维与石蜡储热](#carbon-fiber-paraffin-network)　·　[12 锂硫电池正极](#porous-carbon-fiber-sulfur-cathode)
 
-[空气过滤与吸附](#pacuf)　·　[碳纳米纤维储钠](#sodium-storage)　·　[硫化氢氧化](#h2s-oxidation)　·　[查看全部原图和尺寸](examples/README.md)
+[07 碳纳米纤维储钠](#sodium-storage)　·　[查看全部原图和尺寸](examples/README.md)
+
+<a id="thermal-interface-pad"></a>
 
 ### 01　制备流程与器件装配
 
 从短切碳纤维到导热垫，沿上排看制备步骤。下排用剖面对照氮化硼桥接前后的传热路径，再把导热垫放回散热组件中。
 
-[![碳纤维导热垫的取向、包覆、浸渍、传热对照与装配](examples/thermal-interface-pad.png)](examples/thermal-interface-pad.png)
+[![碳纤维导热垫的取向、包覆、浸渍、传热对照与装配](examples/thermal-interface-pad.png)](examples/thermal-interface-pad.png?raw=1)
 
 ### 02　相变储热机理
 
@@ -109,7 +115,7 @@
 
 上排从各向同性沥青粉末开始，依次展示激光辅助熔喷、稳定化、碳化和 CO₂ 活化。下排从口罩中展开滤层，分别展示纤维网如何捕集 PM₀.₃ 颗粒，以及甲苯如何在介孔中扩散、在微孔中吸附。
 
-[![PACUF-75 纤维的制备、口罩滤层结构、颗粒捕集与甲苯吸附](examples/pacuf-air-filtration.png)](examples/pacuf-air-filtration.png)
+[![PACUF-75 纤维的制备、口罩滤层结构、颗粒捕集与甲苯吸附](examples/pacuf-air-filtration.png)](examples/pacuf-air-filtration.png?raw=1)
 
 <a id="sodium-storage"></a>
 
@@ -123,9 +129,9 @@
 
 ### 08　负载碳酸钠的活性炭纤维与硫化氢氧化
 
-图中展示了 H₂S 在负载 Na₂CO₃ 的活性炭纤维孔壁上可能经历的氧化过程。金色和红色箭头分别指向单质硫和硫酸根。下方的实线表示氧气活化，虚线表示位点再生。
+图中展示了 H₂S 在负载 Na₂CO₃ 的活性炭纤维孔壁上可能经历的氧化过程。金色和红色箭头分别指向单质硫和硫酸根。下方的实线表示氧气活化，虚线表示位点再生。[图 17](#h2s-oxygen-transfer-cycle) 用环形箭头展示这些位点如何再生。
 
-[![负载碳酸钠的活性炭纤维孔壁上的硫化氢氧化与位点再生示意图](examples/activated-carbon-h2s-oxidation.png)](examples/activated-carbon-h2s-oxidation.png)
+[![负载碳酸钠的活性炭纤维孔壁上的硫化氢氧化与位点再生示意图](docs/previews/activated-carbon-h2s-oxidation.png)](examples/activated-carbon-h2s-oxidation.png?raw=1)
 
 <a id="feni-acf-4np-reduction"></a>
 
@@ -178,6 +184,76 @@
 [![FPMEP 单体的合成、电子捕获位点及其与氟化石墨烯的界面作用](docs/previews/fpmep-fg-epoxy.png)](examples/fpmep-fg-epoxy.png?raw=1)
 
 [查看高清原图（6336 × 3480）](examples/fpmep-fg-epoxy.png?raw=1)
+
+<a id="silicone-shielding-heat-transfer"></a>
+
+### 15　硅橡胶复合材料的电磁屏蔽与导热
+
+上排展示沥青基碳纤维和球形氮化硼在硅橡胶中的分布。左下角用波形区分入射波、反射波和透射波。右下角放大两根纤维之间的白色氮化硼颗粒，橙色箭头标出热流路径。
+
+[![碳纤维和氮化硼填充硅橡胶的结构、电磁波传播与热流路径](examples/silicone-shielding-heat-transfer.png)](examples/silicone-shielding-heat-transfer.png?raw=1)
+
+[查看原图（1578 × 997）](examples/silicone-shielding-heat-transfer.png?raw=1)
+
+<a id="coal-tar-pitch-soxhlet"></a>
+
+### 16　煤焦油沥青的索氏抽提分级
+
+左侧是索氏抽提装置。右侧先按甲苯溶解性分级，再用吡啶分离甲苯不溶物。下方的分子模型分别对应甲苯可溶组分、甲苯不溶而吡啶可溶组分和吡啶不溶组分。
+
+[![索氏抽提装置及煤焦油沥青经甲苯和吡啶分级得到的三种组分](docs/previews/coal-tar-pitch-soxhlet.png)](examples/coal-tar-pitch-soxhlet.png?raw=1)
+
+[查看原图（4440 × 2740）](examples/coal-tar-pitch-soxhlet.png?raw=1)
+
+<a id="h2s-oxygen-transfer-cycle"></a>
+
+### 17　硫化氢氧化中的氧转移循环
+
+[图 08](#h2s-oxidation) 把反应分支画在同一片孔壁上。这张图用环形箭头串起三个阶段，从左侧含氧位点出发，经过上方的碳硫键和下方的碳缺陷，再回到再生的含氧位点。右侧两条分支分别指向单质硫和硫酸根。
+
+[![负载碳酸钠的活性炭纤维表面在 25 °C 下发生的氧转移循环与含硫产物分支](docs/previews/h2s-oxygen-transfer-cycle.png)](examples/h2s-oxygen-transfer-cycle.png?raw=1)
+
+[查看原图（6135 × 3570）](examples/h2s-oxygen-transfer-cycle.png?raw=1)
+
+<a id="coaxial-carbon-nanofiber-electrode"></a>
+
+### 18　同轴碳纳米纤维对电极
+
+上图通过纤维端面区分导电碳芯和富氮外壳。下图放大表面位点，用箭头表示电子从碳芯传向表面，参与三碘离子还原为碘离子的过程。
+
+[![同轴碳纳米纤维的导电碳芯、富氮外壳与三碘离子还原示意](docs/previews/coaxial-carbon-nanofiber-electrode.png)](examples/coaxial-carbon-nanofiber-electrode.png?raw=1)
+
+[查看原图（3160 × 3240）](examples/coaxial-carbon-nanofiber-electrode.png?raw=1)
+
+<a id="cuco-phosphide-carbon-fibers"></a>
+
+### 19　铜钴磷化物复合碳纤维的制备
+
+下排从静电纺丝开始，依次展示预氧化、溶剂热生长 CuCo-MOF、磷化和碳化。上方三根单丝的视角保持一致，便于比较前驱体生长和转化前后的纤维表面。
+
+[![煤基纤维膜与单丝对照，展示 CuCo-MOF 生长及转化为 Cu₃P 和 Co₂P 的过程](examples/cuco-phosphide-carbon-fibers.png)](examples/cuco-phosphide-carbon-fibers.png?raw=1)
+
+[查看原图（1740 × 509）](examples/cuco-phosphide-carbon-fibers.png?raw=1)
+
+<a id="pitch-fiber-pressure-sensor"></a>
+
+### 20　沥青基碳纤维微型压力传感器的压阻机理
+
+左侧展示硅膜片和电极的制备，以及单根碳纤维的定位。中央剖面标出纤维跨接电极的位置。对比右侧两图，可以看到加压后硅膜片向上鼓起，碳纤维随之弯曲，电阻增大。
+
+[![微型压力传感器的制备、膜片剖面及加压前后的碳纤维形变](docs/previews/pitch-fiber-pressure-sensor.png)](examples/pitch-fiber-pressure-sensor.png?raw=1)
+
+[查看原图（7110 × 3150）](examples/pitch-fiber-pressure-sensor.png?raw=1)
+
+<a id="directional-heat-transfer-cover"></a>
+
+### 21　碳纤维定向散热概念封面
+
+这幅概念封面取材于 Han 等人对碳纤维取向与散热的研究。上方的磁体和短纤维表现磁场辅助取向。下方的橙色光带标出热流路径，热量从上下两面传入，再沿中间的水平纤维向右传递。
+
+[![芯片上的碳纤维支架通过竖直与水平取向的纤维引导热流转向](docs/previews/directional-heat-transfer-cover.png)](examples/directional-heat-transfer-cover.png?raw=1)
+
+[查看原图（3777 × 5157）](examples/directional-heat-transfer-cover.png?raw=1)
 
 <a id="atlas"></a>
 
@@ -274,4 +350,4 @@
 
 ## 许可
 
-Skill、辅助脚本和项目自编说明采用 [MIT 许可证](LICENSE)。[十四张测试图](examples/README.md)均使用本 Skill 测试绘制，图片的使用说明见示例目录。第三方论文图件的署名和使用条件见[逐图索引](atlas/sources.csv)，不随代码改授 MIT 许可。
+Skill、辅助脚本和项目自编说明采用 [MIT 许可证](LICENSE)。[二十一张测试图](examples/README.md)均使用本 Skill 测试绘制，图片的使用说明见示例目录。第三方论文图件的署名和使用条件见[逐图索引](atlas/sources.csv)，不随代码改授 MIT 许可。
