@@ -1,6 +1,6 @@
 # 测试图原件
 
-**本目录的十二张图均使用本项目的 [Blender + Photoshop 科研绘图 Skill](../skills/blender-ps-scientific-illustration-skill/SKILL.md) 测试绘制。** 可以在[项目首页](../README.md#gallery)连贯阅读，也可单独查看原图。
+**本目录的十三张图均使用本项目的 [Blender + Photoshop 科研绘图 Skill](../skills/blender-ps-scientific-illustration-skill/SKILL.md) 测试绘制。** 可以在[项目首页](../README.md#gallery)连贯阅读，也可单独查看原图。
 
 | 文件 | 图种 | 像素 |
 | --- | --- | ---: |
@@ -16,5 +16,8 @@
 | [沥青基非织造碳纤维电极的制备与润湿](nwcf-flow-battery.png) | 熔喷成网、液流电池装配与润湿对照 | 5287 × 2873 |
 | [碳桥连接的碳纤维网络与石蜡相变储热](carbon-fiber-paraffin-network.png) | 树脂碳化成桥、真空浸渍与面内传热 | 5670 × 2388 |
 | [多孔碳纤维载硫与锂硫电池放电过程](porous-carbon-fiber-sulfur-cathode.png) | 静电纺丝、活化造孔、载硫与放电转化 | 1320 × 744 |
+| [FusionRegister 可见光与红外图像融合配准](fusionregister.png) | 输入与融合结果、局部配准前后对照 | 5760 × 2400 |
+
+FusionRegister 示例中的输入图像、融合结果及裁片来自 Bian 等人（2026）的 [FusionRegister 论文](https://arxiv.org/abs/2603.07667)图 1 和图 7。标题插画、中央曲面和右下角的网格为示意。原文图像的权利归原权利人所有。
 
 这些测试图由项目维护者提供，用于展示和讨论绘图效果。图片未按仓库的 MIT 许可证另行授权。若需将原图用于论文、转载或商业项目，请先联系维护者并核对相应权利。示意图中的模型和箭头不能替代实际数据与论文证据。

@@ -2,7 +2,9 @@
 
 按用户选定的画风自动选择绘图软件。纯平面优先用 Illustrator，伪三维和三维用 Blender 建模渲染。适合机理图、制备流程图、研究型论文图文摘要（GA）和综述 TOC 图。
 
-**[下载 Skill v1.7.0](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.7.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看新增的四张图](#feni-acf-4np-reduction)　·　[更新说明](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/tag/v1.7.0)
+**[下载 Skill v1.8.0](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看 FusionRegister 示例](#fusionregister)　·　[更新说明](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/tag/v1.8.0)
+
+**计算机、电子、电气等工科图按用途用图。** 展示实际效果的结果区必须使用本研究的真实照片、实测影像或算法原始输出。输入对照和局部放大也保留对应原图，无需逐张指定。缺图会先查原文和补充材料，仍找不到就说明缺口，不重画、不生成替代图。非结果区的原理、流程、中心标识和装饰均用原创示意，不放真实照片。[查看分区用图规则](skills/blender-ps-scientific-illustration-skill/references/05-scale-and-detail.md)
 
 **局部可以反复改。** 保留已确认的布局、配色和模型，只重做受影响的部分。每轮沿用已有记录，按需查阅相关小节和原图，减少重复读入大图和长文。改动处看前后对照，交付前检查整图，确认其他区域没有误改。[查看局部改稿方法](skills/blender-ps-scientific-illustration-skill/references/revisions.md)
 
@@ -39,11 +41,11 @@
 
 **在普通聊天框里回答也有效。** 意思说清楚就算回答，不必点选、照抄选项或回到旧问题框。一次说了几项就同时记下，后续只问缺项。主动改口时只更新相应部分。
 
-**显微图和数据图仅在明确要求时加入。** SEM、TEM、照片、谱图、统计图、性能曲线和模拟结果图等默认只用来核实研究内容。发论文、让看原图或参考布局都不会自动加图，也不会额外询问。你点名哪些图件，就只放哪些，并保护标尺、坐标和必要图例。局部修改不擅自增删底稿的其他内容。
+**其他附图按明确要求加入。** 不因查阅论文或参考布局而增添 SEM、TEM、照片、谱图、统计图、性能曲线或模拟结果图。保留标尺、坐标和必要图例。局部修改不擅自增删底稿的其他内容。
 
 **独立构图时对照三篇文献。** 需要独立设计布局时，把三幅文献原图 A、B、C 排进同一张总览图，每幅用一句话说明这套排法。三套布局并排比较，只选一套。示意部分默认统一画风，参考图建模以一幅图为主。选第一种方式则围绕指定参考图确认布局，无需改用三篇论文。两种方式均按研究证据核实材料和机理。
 
-[查看七步流程图](docs/workflow.pdf)　·　[十二张测试图](#gallery)　·　[三册 PDF 图集](#atlas)　·　[查看 Skill 入口和分项说明](skills/blender-ps-scientific-illustration-skill/SKILL.md)
+[查看七步流程图](docs/workflow.pdf)　·　[十三张测试图](#gallery)　·　[三册 PDF 图集](#atlas)　·　[查看 Skill 入口和分项说明](skills/blender-ps-scientific-illustration-skill/SKILL.md)
 
 > **实测感受**
 >
@@ -53,11 +55,13 @@
 
 <a id="gallery"></a>
 
-## 十二张测试图
+## 十三张测试图
 
-**以下十二张图均使用本项目的 Blender + Photoshop 科研绘图 Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
+**以下十三张图均使用本项目的 Blender + Photoshop 科研绘图 Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
 
-**本次新增**　[09 Fe/Ni 催化还原](#feni-acf-4np-reduction)　·　[10 液流电池电极](#nwcf-flow-battery)　·　[11 碳纤维与石蜡储热](#carbon-fiber-paraffin-network)　·　[12 锂硫电池正极](#porous-carbon-fiber-sulfur-cathode)
+**本次新增**　[13　FusionRegister 可见光与红外图像融合配准](#fusionregister)
+
+[09 Fe/Ni 催化还原](#feni-acf-4np-reduction)　·　[10 液流电池电极](#nwcf-flow-battery)　·　[11 碳纤维与石蜡储热](#carbon-fiber-paraffin-network)　·　[12 锂硫电池正极](#porous-carbon-fiber-sulfur-cathode)
 
 [空气过滤与吸附](#pacuf)　·　[碳纳米纤维储钠](#sodium-storage)　·　[硫化氢氧化](#h2s-oxidation)　·　[查看全部原图和尺寸](examples/README.md)
 
@@ -147,6 +151,16 @@
 
 [![煤焦油沥青基多孔碳纤维的制备、载硫和放电时孔内硫物种的变化](examples/porous-carbon-fiber-sulfur-cathode.png)](examples/porous-carbon-fiber-sulfur-cathode.png)
 
+<a id="fusionregister"></a>
+
+### 13　FusionRegister 可见光与红外图像融合配准
+
+对照橙框和青框里的鞋边，可以看到局部配准前后的重影变化。下排展示日间与夜间场景、五种融合模型的配准前后对照，以及行人与背景的局部细节。
+
+[![FusionRegister 可见光与红外输入、行人鞋边放大及五种融合模型的配准前后对照](examples/fusionregister.png)](examples/fusionregister.png)
+
+实拍输入、融合结果及其局部裁片来自 [Bian 等人的 FusionRegister 论文](https://arxiv.org/abs/2603.07667)图 1 和图 7。标题插画、中央曲面和右下角的形变网格为原创示意。网格不代表实测位移。
+
 <a id="atlas"></a>
 
 ## 三册 PDF 图集
@@ -165,7 +179,7 @@
 
 ## 在 Codex 中使用
 
-1. 下载 [Skill v1.7.0 安装包](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.7.0/blender-ps-scientific-illustration-skill.zip) 并解压。也可以直接使用仓库里的 [Skill 文件夹](skills/blender-ps-scientific-illustration-skill/)。文献图集可按需下载。
+1. 下载 [Skill v1.8.0 安装包](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip) 并解压。也可以直接使用仓库里的 [Skill 文件夹](skills/blender-ps-scientific-illustration-skill/)。文献图集可按需下载。
 2. 将解压出的 `blender-ps-scientific-illustration-skill` 文件夹放到项目的 `.agents/skills/` 目录中。希望跨项目使用时，可放到用户主目录的 `.agents/skills/`。请确认文件夹里能直接看到 `SKILL.md`。详见 [Codex 官方说明](https://developers.openai.com/codex/skills/)。
 3. 在 Codex 中输入下面这段话。把主题和研究内容替换成自己的即可。
 
@@ -174,7 +188,7 @@
 我想说明多孔骨架中的石蜡如何储热与放热，科学内容以我提供的论文为准。
 请用中文沟通，图内用英文。先讲科学路线，按我给定的内容和张数找参考图。未限定参考范围且方向未定时，再让我选择按参考图的风格和布局画，
 还是按科学路线画。按科学路线独立构图时，请比较三篇其他论文的示意图并标明借鉴范围。
-按构图布局、建模感、示意图表达方式、示意图设计的顺序逐项核对。本轮聊天里已答的直接沿用。先按原文核对各阶段形貌。选好怎样表达关系后，再给我看文献局部，单独让我选各处具体设计。借鉴示意图设计时，请自行微调局部，不用再问我改哪里。除非我明确要求，否则不加显微图、数据图等。工艺参数、测试结果和数据只标必要内容。
+按构图布局、建模感、示意图表达方式、示意图设计的顺序逐项核对。本轮聊天里已答的直接沿用。先按原文核对各阶段形貌。选好怎样表达关系后，再给我看文献局部，单独让我选各处具体设计。借鉴示意图设计时，请自行微调局部，不用再问我改哪里。工科图的结果对照保留真实原图，非结果区用示意，不另加未指定的显微图或数据图。工艺参数、测试结果和数据只标必要内容。
 当我说“重新开始流程”，只保留科学路线及依据。四项分别重新查文献。建模感未定时请主动找三张文献图，我可以选其中一张或另贴参考图，不列预设画风。每轮把全部候选参考图放进一张总览图，让我看图选画法。
 每张图只选一套布局，不混用其他候选的排法。示意画风统一。先分析整体视觉关系。指定建模参考时，先把参考局部和原创局部小样并排给我看。涉及多种搭配时做组合小样，我确认后再画整图。只借建模感时，保留已定的示意表达、具体设计、布局与配色。整图小样与适用的整图参考同宽对照。换色先用位图试，定稿后更新对应源图层。
 ```
@@ -191,9 +205,9 @@
 | 02　确定视觉依据 | 按四方面匹配度筛选整图与局部参考。独立构图另找三篇文献，单选一套布局。重开时四项各自查图，每幅只说可借鉴的画法。 |
 | 03　分轮确认 | 依次确认构图布局、建模感、示意图表达方式、示意图设计。聊天和问题框同等有效，只补未定项。 |
 | 04　核实材料画法与配色 | 对照原文复核形态、分布、连接和图例。分析整体视觉关系，按信息含义和辨识度配色。 |
-| 05　制作小样 | 从首稿起逐支设计箭头。指定参考质感时先看局部或组合小样，确认后再画整图。与适用参考同宽对照，检查没有擅加显微图或数据图。 |
+| 05　制作小样 | 从首稿起逐支设计箭头。指定参考质感时先看局部或组合小样，确认后再画整图。与适用参考同宽对照，核对结果区原图和指定附图。 |
 | 06　绘制与合成 | 纯平面优先用 Illustrator，伪三维和三维用 Blender 建模渲染。混合图按部位制作，文字、图例和箭头保持可编辑。 |
-| 07　核对与交付 | 局部修改后叠图复核，按指定格式交付。矢量图默认保留可编辑 .ai 和成品 PNG。需要交付 Blender 工程时才按批归档。 |
+| 07　核对与交付 | 核对结果区的原图与裁片，局部修改后叠图复核，按指定格式交付。矢量图默认保留可编辑 .ai 和成品 PNG。需要交付 Blender 工程时才按批归档。 |
 
 **示意图设计可以借鉴，绘制时会主动微调局部。** 选定设计后，保留整体方案与科学关系，自行调整局部取景、细节取舍或非关键构件的画法。无需你再指定改哪里。小样和交付前并排对照，忽略文字与颜色后仍应看得出区别。不为求差异改动材料形貌、工艺关系或实测图。详见[示意图设计与复查](skills/blender-ps-scientific-illustration-skill/references/04-layouts.md)。
 
@@ -242,4 +256,4 @@
 
 ## 许可
 
-Skill、辅助脚本和项目自编说明采用 [MIT 许可证](LICENSE)。[十二张测试图](examples/README.md)均使用本 Skill 测试绘制，图片的使用说明见示例目录。第三方论文图件的署名和使用条件见[逐图索引](atlas/sources.csv)，不随代码改授 MIT 许可。
+Skill、辅助脚本和项目自编说明采用 [MIT 许可证](LICENSE)。[十三张测试图](examples/README.md)均使用本 Skill 测试绘制，图片的使用说明见示例目录。第三方论文图件的署名和使用条件见[逐图索引](atlas/sources.csv)，不随代码改授 MIT 许可。
