@@ -1,6 +1,6 @@
 # 测试图原件
 
-**本目录的二十一张图均使用本项目的 [Sci Multi-Tool Illustration Skill](../skills/blender-ps-scientific-illustration-skill/SKILL.md) 测试绘制。** 可以在[项目首页](../README.md#gallery)连贯阅读，也可单独查看原图。
+**本目录的十九张图均使用本项目的 [Sci Multi-Tool Illustration Skill](../skills/blender-ps-scientific-illustration-skill/SKILL.md) 测试绘制。** 可以在[项目首页](../README.md#gallery)连贯阅读，也可单独查看原图。
 
 | 文件 | 图种 | 像素 |
 | --- | --- | ---: |
@@ -10,7 +10,6 @@
 | [煤液化沥青成孔 · 精细建模](pore-formation-detailed.png) | 机理假设 | 2688 × 1456 |
 | [沥青基碳纤维及其衍生材料](pitch-carbon-fibers-toc.png) | 综述 TOC | 1600 × 1088 |
 | [活性炭超细纤维与空气净化](pacuf-air-filtration.png?raw=1) | 制备、口罩滤层、颗粒捕集与甲苯吸附 | 1544 × 1019 |
-| [富硫沥青基碳纳米纤维储钠](sulfur-doped-sodium-storage.png) | 制备、轴向孔、碳层间距与全电池放电 | 5760 × 4320 |
 | [负载碳酸钠的活性炭纤维与硫化氢氧化](activated-carbon-h2s-oxidation.png?raw=1) | 硫化氢氧化与位点再生机理示意 | 5400 × 2700 |
 | [Fe/Ni 负载活性炭纤维催化还原 4-硝基苯酚](feni-acf-4np-reduction.png) | 水热负载与煅烧、表面和孔内反应路径 | 4578 × 2048 |
 | [沥青基非织造碳纤维电极的制备与润湿](nwcf-flow-battery.png) | 熔喷成网、液流电池装配与润湿对照 | 5287 × 2873 |
@@ -19,7 +18,6 @@
 | [FusionRegister 可见光与红外图像融合配准](fusionregister.png) | 输入与融合结果、局部配准前后对照 | 5760 × 2400 |
 | [改性环氧树脂中的电子捕获与界面作用](fpmep-fg-epoxy.png?raw=1) | 硫醇–烯点击反应、电子捕获与氟化石墨烯界面 | 6336 × 3480 |
 | [硅橡胶复合材料的电磁屏蔽与导热](silicone-shielding-heat-transfer.png?raw=1) | 填料分布、电磁波传播与颗粒导热桥 | 1578 × 997 |
-| [煤焦油沥青的索氏抽提分级](coal-tar-pitch-soxhlet.png?raw=1) | 抽提装置、溶剂分级与代表性分子模型 | 4440 × 2740 |
 | [硫化氢氧化中的氧转移循环](h2s-oxygen-transfer-cycle.png?raw=1) | 含氧位点、碳硫键、碳缺陷与位点再生 | 6135 × 3570 |
 | [同轴碳纳米纤维对电极](coaxial-carbon-nanofiber-electrode.png?raw=1) | 芯壳结构、电子传输与三碘离子还原 | 3160 × 3240 |
 | [铜钴磷化物复合碳纤维的制备](cuco-phosphide-carbon-fibers.png?raw=1) | 静电纺丝、CuCo-MOF 生长与磷化物转化 | 1740 × 509 |
