@@ -8,7 +8,7 @@
 
 **从科学原理出发，独立设计构图和模型。** 参考文献用于理解研究内容和表达思路，避免照搬原图，最大限度降低图片侵权风险。逐项核对结构、材质、光影和标注，减少模板化构图与细节失真，尽量消除“AI 味”，力求降低原创图被误判为 AI 直出图的风险。
 
-**[下载 Skill v1.8.0](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看 FusionRegister 示例](#fusionregister)　·　[更新说明](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/tag/v1.8.0)
+**[下载 Skill v1.8.0](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看环氧树脂机理图](#fpmep-fg-epoxy)　·　[查看 FusionRegister 示例](#fusionregister)　·　[更新说明](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/tag/v1.8.0)
 
 **计算机、电子、电气等工科图按用途用图。** 展示实际效果的结果区必须使用本研究的真实照片、实测影像或算法原始输出。输入对照和局部放大也保留对应原图，无需逐张指定。缺图会先查原文和补充材料，仍找不到就说明缺口，不重画、不生成替代图。非结果区的原理、流程、中心标识和装饰均用原创示意，不放真实照片。[查看分区用图规则](skills/blender-ps-scientific-illustration-skill/references/05-scale-and-detail.md)
 
@@ -51,7 +51,7 @@
 
 **独立构图时对照三篇文献。** 需要独立设计布局时，把三幅文献原图 A、B、C 排进同一张总览图，每幅用一句话说明这套排法。三套布局并排比较，只选一套。示意部分默认统一画风，参考图建模以一幅图为主。选第一种方式则围绕指定参考图确认布局，无需改用三篇论文。两种方式均按研究证据核实材料和机理。
 
-[查看七步流程图](docs/workflow.pdf)　·　[十三张测试图](#gallery)　·　[三册 PDF 图集](#atlas)　·　[查看 Skill 入口和分项说明](skills/blender-ps-scientific-illustration-skill/SKILL.md)
+[查看七步流程图](docs/workflow.pdf)　·　[十四张测试图](#gallery)　·　[三册 PDF 图集](#atlas)　·　[查看 Skill 入口和分项说明](skills/blender-ps-scientific-illustration-skill/SKILL.md)
 
 > **实测感受**
 >
@@ -61,11 +61,13 @@
 
 <a id="gallery"></a>
 
-## 十三张测试图
+## 十四张测试图
 
-**以下十三张图均使用Sci Multi-Tool Illustration Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
+**以下十四张图均使用 Sci Multi-Tool Illustration Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
 
-**本次新增**　[13　FusionRegister 可见光与红外图像融合配准](#fusionregister)
+**本次新增**　[14　改性环氧树脂中的电子捕获与界面作用](#fpmep-fg-epoxy)
+
+[13　FusionRegister 可见光与红外图像融合配准](#fusionregister)
 
 [09 Fe/Ni 催化还原](#feni-acf-4np-reduction)　·　[10 液流电池电极](#nwcf-flow-battery)　·　[11 碳纤维与石蜡储热](#carbon-fiber-paraffin-network)　·　[12 锂硫电池正极](#porous-carbon-fiber-sulfur-cathode)
 
@@ -167,6 +169,16 @@
 
 实拍输入、融合结果及其局部裁片来自 [Bian 等人的 FusionRegister 论文](https://arxiv.org/abs/2603.07667)图 1 和图 7。标题插画、中央曲面和右下角的形变网格为原创示意。网格不代表实测位移。
 
+<a id="fpmep-fg-epoxy"></a>
+
+### 14　改性环氧树脂中的电子捕获与界面作用
+
+右侧将反应前后的分子骨架上下对齐。金色标注指向新形成的两个 C–S 键，蓝色亮光标出电子捕获位点。左上角以未改性环氧树脂为对照，左下角放大五氟苯基与氟化石墨烯（FG）的界面。
+
+[![FPMEP 单体的合成、电子捕获位点及其与氟化石墨烯的界面作用](docs/previews/fpmep-fg-epoxy.png)](examples/fpmep-fg-epoxy.png?raw=1)
+
+[查看高清原图（6336 × 3480）](examples/fpmep-fg-epoxy.png?raw=1)　·　[Sima 等的原文（Chemical Engineering Journal，2024）](https://doi.org/10.1016/j.cej.2024.156745)
+
 <a id="atlas"></a>
 
 ## 三册 PDF 图集
@@ -262,4 +274,4 @@
 
 ## 许可
 
-Skill、辅助脚本和项目自编说明采用 [MIT 许可证](LICENSE)。[十三张测试图](examples/README.md)均使用本 Skill 测试绘制，图片的使用说明见示例目录。第三方论文图件的署名和使用条件见[逐图索引](atlas/sources.csv)，不随代码改授 MIT 许可。
+Skill、辅助脚本和项目自编说明采用 [MIT 许可证](LICENSE)。[十四张测试图](examples/README.md)均使用本 Skill 测试绘制，图片的使用说明见示例目录。第三方论文图件的署名和使用条件见[逐图索引](atlas/sources.csv)，不随代码改授 MIT 许可。
