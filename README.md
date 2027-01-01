@@ -1,6 +1,8 @@
 # blender+ps科研绘图skill
 
-按用户选定的画风自动选择绘图软件。纯平面优先用 Illustrator，伪三维和三维用 Blender 建模渲染。适合机理图、制备流程图、研究型论文图文摘要（GA）和综述 TOC 图。
+适用于材料科学、化学化工、能源与储能、环境工程、计算机科学（含计算机视觉）、电子信息、电气工程、通信、自动化、机器人、传感与成像等领域。可绘制机理图、制备流程图、算法图、研究论文图文摘要（GA）和综述 TOC 图。
+
+根据选定的画风自动选择绘图软件。纯平面图优先用 Illustrator，伪三维和三维图用 Blender 建模渲染。
 
 **[下载 Skill v1.8.0](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看 FusionRegister 示例](#fusionregister)　·　[更新说明](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/tag/v1.8.0)
 
@@ -49,7 +51,7 @@
 
 > **实测感受**
 >
-> 机理图和制备流程图的效果比较好，尤其适合展示剖面、结构变化和传递路径。综述 TOC 图稍弱，应用类别多时容易显得拥挤，通常需要再调整主次、间距和留白。
+> **机理图、制备流程图和算法图效果较好。** 机理图和制备流程图适合展示材料剖面、结构变化和传递路径。[FusionRegister 算法图](#fusionregister)用同一位行人的鞋边特写对比配准前后的重影变化。综述 TOC 图在应用类别较多时容易显得拥挤，通常还需调整主次、间距和留白。
 >
 > **关于 token 消耗。** 文献检索、逐图核对、查看渲染小样和反复修改都会增加消耗。早期测试在 Codex **持续模式（`persistent`）** 下完成，测试机器的默认推理强度为 **极高（`xhigh`）**。这是本次使用环境，Skill 本身不强制指定推理档位。新版会按需读取材料并复用已确认的结果。实际消耗随任务和修改范围变化。
 
