@@ -177,7 +177,7 @@
 
 [![FPMEP 单体的合成、电子捕获位点及其与氟化石墨烯的界面作用](docs/previews/fpmep-fg-epoxy.png)](examples/fpmep-fg-epoxy.png?raw=1)
 
-[查看高清原图（6336 × 3480）](examples/fpmep-fg-epoxy.png?raw=1)　·　[Sima 等的原文（Chemical Engineering Journal，2024）](https://doi.org/10.1016/j.cej.2024.156745)
+[查看高清原图（6336 × 3480）](examples/fpmep-fg-epoxy.png?raw=1)
 
 <a id="atlas"></a>
 
