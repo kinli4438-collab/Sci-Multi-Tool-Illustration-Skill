@@ -1,10 +1,14 @@
-# blender+ps科研绘图skill
+# Sci Multi-Tool Illustration Skill
 
 适用于材料科学、化学化工、能源与储能、环境工程、计算机科学（含计算机视觉）、电子信息、电气工程、通信、自动化、机器人、传感与成像等领域。可绘制机理图、制备流程图、算法图、研究论文图文摘要（GA）和综述 TOC 图。
 
-根据选定的画风自动选择绘图软件。纯平面图优先用 Illustrator，伪三维和三维图用 Blender 建模渲染。
+**AI 会根据你选定的画风自动选择绘图软件。** 平面图优先用 Illustrator 绘制，伪三维和三维图用 Blender 建模渲染，需要分层合成时再用 Photoshop。
 
-**[下载 Skill v1.8.0](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看 FusionRegister 示例](#fusionregister)　·　[更新说明](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/tag/v1.8.0)
+**每张成图均可提供可编辑的 Illustrator（`.ai`）源文件。** 文字、箭头和矢量图形可以单独修改。照片和三维渲染图以位图置入，保留原始细节。
+
+**从科学原理出发，独立设计构图和模型。** 参考文献用于理解研究内容和表达思路，避免照搬原图，最大限度降低图片侵权风险。逐项核对结构、材质、光影和标注，减少模板化构图与细节失真，尽量消除“AI 味”，力求降低原创图被误判为 AI 直出图的风险。
+
+**[下载 Skill v1.8.0](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看 FusionRegister 示例](#fusionregister)　·　[更新说明](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/tag/v1.8.0)
 
 **计算机、电子、电气等工科图按用途用图。** 展示实际效果的结果区必须使用本研究的真实照片、实测影像或算法原始输出。输入对照和局部放大也保留对应原图，无需逐张指定。缺图会先查原文和补充材料，仍找不到就说明缺口，不重画、不生成替代图。非结果区的原理、流程、中心标识和装饰均用原创示意，不放真实照片。[查看分区用图规则](skills/blender-ps-scientific-illustration-skill/references/05-scale-and-detail.md)
 
@@ -59,7 +63,7 @@
 
 ## 十三张测试图
 
-**以下十三张图均使用本项目的 Blender + Photoshop 科研绘图 Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
+**以下十三张图均使用Sci Multi-Tool Illustration Skill 测试绘制。** 点击图片可查看原始 PNG。科学结论、比例和参数请对照相应论文或实验记录。
 
 **本次新增**　[13　FusionRegister 可见光与红外图像融合配准](#fusionregister)
 
@@ -171,17 +175,17 @@
 
 | 图册 | 主要内容 | 在线查图 | 原版下载 |
 | --- | --- | --- | --- |
-| 综述图集 · 250 篇 | TOC 与摘要 80 张、机理 90 张、制备 80 张 | [R001–R250](atlas/review-atlas-250.md) | [PDF · 75.05 MiB](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.1.0/review-atlas-250.pdf) |
-| 研究论文图集 · 250 篇 | TOC 与摘要 70 张、机理 80 张、制备 100 张 | [A001–A250](atlas/research-atlas-250.md) | [PDF · 76.40 MiB](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.1.0/research-atlas-250.pdf) |
-| 综述百图精选 · 100 张 | 期刊 TOC、摘要配图、跨尺度结构、机理、制备各 20 张 | [001–100](atlas/review-selection-100.md) | [PDF · 45.38 MiB](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.1.0/review-selection-100.pdf) |
+| 综述图集 · 250 篇 | TOC 与摘要 80 张、机理 90 张、制备 80 张 | [R001–R250](atlas/review-atlas-250.md) | [PDF · 75.05 MiB](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.1.0/review-atlas-250.pdf) |
+| 研究论文图集 · 250 篇 | TOC 与摘要 70 张、机理 80 张、制备 100 张 | [A001–A250](atlas/research-atlas-250.md) | [PDF · 76.40 MiB](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.1.0/research-atlas-250.pdf) |
+| 综述百图精选 · 100 张 | 期刊 TOC、摘要配图、跨尺度结构、机理、制备各 20 张 | [001–100](atlas/review-selection-100.md) | [PDF · 45.38 MiB](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.1.0/review-selection-100.pdf) |
 
-[浏览出处与许可说明](atlas/README.md)　·　[下载 600 条逐图索引 CSV](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.1.0/sources.csv)
+[浏览出处与许可说明](atlas/README.md)　·　[下载 600 条逐图索引 CSV](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.1.0/sources.csv)
 
 图集供非商业学习与检索。选图时仍需按当前课题核对原文，筛除画风不合适或有明确生成式 AI 辅助说明的图。图集中的第三方图件沿用原许可，详见各条记录。
 
 ## 在 Codex 中使用
 
-1. 下载 [Skill v1.8.0 安装包](https://github.com/kinli4438-collab/blender-ps-scientific-illustration-skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip) 并解压。也可以直接使用仓库里的 [Skill 文件夹](skills/blender-ps-scientific-illustration-skill/)。文献图集可按需下载。
+1. 下载 [Skill v1.8.0 安装包](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip) 并解压。也可以直接使用仓库里的 [Skill 文件夹](skills/blender-ps-scientific-illustration-skill/)。文献图集可按需下载。
 2. 将解压出的 `blender-ps-scientific-illustration-skill` 文件夹放到项目的 `.agents/skills/` 目录中。希望跨项目使用时，可放到用户主目录的 `.agents/skills/`。请确认文件夹里能直接看到 `SKILL.md`。详见 [Codex 官方说明](https://developers.openai.com/codex/skills/)。
 3. 在 Codex 中输入下面这段话。把主题和研究内容替换成自己的即可。
 
