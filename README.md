@@ -8,13 +8,15 @@
 
 **从科学原理出发，独立设计构图和模型。** 参考文献用于理解研究内容和表达思路，避免照搬原图，最大限度降低图片侵权风险。逐项核对结构、材质、光影和标注，减少模板化构图与细节失真，尽量消除“AI 味”，力求降低原创图被误判为 AI 直出图的风险。
 
-**[下载 Skill v1.8.0](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看环氧树脂机理图](#fpmep-fg-epoxy)　·　[查看 FusionRegister 示例](#fusionregister)　·　[更新说明](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/tag/v1.8.0)
+**[下载 Skill v1.9.0](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.9.0/blender-ps-scientific-illustration-skill.zip)**　·　[查看环氧树脂机理图](#fpmep-fg-epoxy)　·　[查看 FusionRegister 示例](#fusionregister)　·　[更新说明](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/tag/v1.9.0)
 
-**计算机、电子、电气等工科图按用途用图。** 展示实际效果的结果区必须使用本研究的真实照片、实测影像或算法原始输出。输入对照和局部放大也保留对应原图，无需逐张指定。缺图会先查原文和补充材料，仍找不到就说明缺口，不重画、不生成替代图。非结果区的原理、流程、中心标识和装饰均用原创示意，不放真实照片。[查看分区用图规则](skills/blender-ps-scientific-illustration-skill/references/05-scale-and-detail.md)
+**算法图按用途区分视觉创意、运算原理和真实结果。** 立体字、中心图标、配色与构图可自由设计。算法原理可原创绘制，数学关系和运算逻辑须符合原文。计算机、电子、电气等工科图的非结果区不用真实照片。凡用来展示效果的照片、热力图、注意力图、位移场、形变网格和分割掩膜等，都须有对应的真实原件或数据，不自行模拟。配对输入和放大局部保留对应原图，缺图先查原文和补充材料，仍缺就说明缺口。[查看分区用图规则](skills/blender-ps-scientific-illustration-skill/references/05-scale-and-detail.md)
+
+**所有科研图默认不加说明性页脚。** 来源、构图参考和示意说明按需放在图外。保留必要的分图编号、方法名、图例、单位、标尺和色标。[查看图内文字规则](skills/blender-ps-scientific-illustration-skill/references/04-layouts.md)
 
 **局部可以反复改。** 保留已确认的布局、配色和模型，只重做受影响的部分。每轮沿用已有记录，按需查阅相关小节和原图，减少重复读入大图和长文。改动处看前后对照，交付前检查整图，确认其他区域没有误改。[查看局部改稿方法](skills/blender-ps-scientific-illustration-skill/references/revisions.md)
 
-**第一张小样就画好箭头。** 主流程、分支和局部小箭头都要根据起点和终点设计走向、宽窄、箭肩、端头与配色。首次展示前逐支检查，不用默认箭头占位。化学反应和电子转移等规范符号保留原意。[查看箭头设计细则](skills/blender-ps-scientific-illustration-skill/references/arrows.md)
+**首轮生图直接使用[九款固定箭头](skills/blender-ps-scientific-illustration-skill/assets/arrows/reference.png)。** 主流程、分支和局部箭头都从样张选用，弯曲程度和颜色可以调整。箭肩、头尾、比例、渐隐、描边和分色保持原样。规范科学符号按原意保留。示意图和箭头默认尽量避开青色、浅青及蓝绿色，用户指定颜色和数据色标优先。[查看样式和用法](skills/blender-ps-scientific-illustration-skill/references/arrows.md)
 
 **直接说想说明什么，或发来已有材料。** 不用先选图种和内容来源。能从资料里读出的信息直接采用。只有缺少关键事实、会改变图意时，才追问具体内容。
 
@@ -55,7 +57,7 @@
 
 > **实测感受**
 >
-> **机理图、制备流程图和算法图效果较好。** 机理图和制备流程图适合展示材料剖面、结构变化和传递路径。[FusionRegister 算法图](#fusionregister)用同一位行人的鞋边特写对比配准前后的重影变化。综述 TOC 图在应用类别较多时容易显得拥挤，通常还需调整主次、间距和留白。
+> **机理图、制备流程图和算法图效果较好。** 机理图和制备流程图适合展示材料剖面、结构变化和传递路径。[FusionRegister 算法图](#fusionregister)展示同一位行人的鞋边细节和五种融合模型的配准前后对照。综述 TOC 图在应用类别较多时容易显得拥挤，通常还需调整主次、间距和留白。
 >
 > **关于 token 消耗。** 文献检索、逐图核对、查看渲染小样和反复修改都会增加消耗。早期测试在 Codex **持续模式（`persistent`）** 下完成，测试机器的默认推理强度为 **极高（`xhigh`）**。这是本次使用环境，Skill 本身不强制指定推理档位。新版会按需读取材料并复用已确认的结果。实际消耗随任务和修改范围变化。
 
@@ -161,11 +163,11 @@
 
 ### 12　FusionRegister 可见光与红外图像融合配准
 
-对照橙框和青框里的鞋边，可以看到局部配准前后的重影变化。下排展示日间与夜间场景、五种融合模型的配准前后对照，以及行人与背景的局部细节。
+上排橙框和青框对比已有方法与 FusionRegister 的鞋边细节。下排中间按列展示五种融合模型各自加用 FusionRegister 前后的结果，两侧展示日间与夜间场景以及行人与背景的局部细节。
 
 [![FusionRegister 可见光与红外输入、行人鞋边放大及五种融合模型的配准前后对照](examples/fusionregister.png)](examples/fusionregister.png)
 
-实拍输入、融合结果及其局部裁片来自 [Bian 等人的 FusionRegister 论文](https://arxiv.org/abs/2603.07667)图 1 和图 7。标题插画、中央曲面和右下角的形变网格为原创示意。网格不代表实测位移。
+实拍输入、融合结果及其局部裁片来自 [Bian 等人的 FusionRegister 论文](https://arxiv.org/abs/2603.07667)图 1 和图 7。整体构图参考 Li 与 Zhu 的 [OmniSpec-World 图 1](https://arxiv.org/pdf/2612.24587v1#page=1)。标题插画与中央曲面另绘。这个旧版示例右下角的网格仅解释形变概念，未使用该样本的预测位移场。新图将此类示意网格与真实结果分开，出处及说明留在图外。
 
 <a id="fpmep-fg-epoxy"></a>
 
@@ -255,7 +257,7 @@
 
 ## 在 Codex 中使用
 
-1. 下载 [Skill v1.8.0 安装包](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.8.0/blender-ps-scientific-illustration-skill.zip) 并解压。也可以直接使用仓库里的 [Skill 文件夹](skills/blender-ps-scientific-illustration-skill/)。文献图集可按需下载。
+1. 下载 [Skill v1.9.0 安装包](https://github.com/kinli4438-collab/Sci-Multi-Tool-Illustration-Skill/releases/download/v1.9.0/blender-ps-scientific-illustration-skill.zip) 并解压。也可以直接使用仓库里的 [Skill 文件夹](skills/blender-ps-scientific-illustration-skill/)。文献图集可按需下载。
 2. 将解压出的 `blender-ps-scientific-illustration-skill` 文件夹放到项目的 `.agents/skills/` 目录中。希望跨项目使用时，可放到用户主目录的 `.agents/skills/`。请确认文件夹里能直接看到 `SKILL.md`。详见 [Codex 官方说明](https://developers.openai.com/codex/skills/)。
 3. 在 Codex 中输入下面这段话。把主题和研究内容替换成自己的即可。
 
@@ -264,7 +266,7 @@
 我想说明多孔骨架中的石蜡如何储热与放热，科学内容以我提供的论文为准。
 请用中文沟通，图内用英文。先讲科学路线，按我给定的内容和张数找参考图。未限定参考范围且方向未定时，再让我选择按参考图的风格和布局画，
 还是按科学路线画。按科学路线独立构图时，请比较三篇其他论文的示意图并标明借鉴范围。
-按构图布局、建模感、示意图表达方式、示意图设计的顺序逐项核对。本轮聊天里已答的直接沿用。先按原文核对各阶段形貌。选好怎样表达关系后，再给我看文献局部，单独让我选各处具体设计。借鉴示意图设计时，请自行微调局部，不用再问我改哪里。工科图的结果对照保留真实原图，非结果区用示意，不另加未指定的显微图或数据图。工艺参数、测试结果和数据只标必要内容。
+按构图布局、建模感、示意图表达方式、示意图设计的顺序逐项核对。本轮聊天里已答的直接沿用。先按原文核对各阶段形貌。选好怎样表达关系后，再给我看文献局部，单独让我选各处具体设计。借鉴示意图设计时，请自行微调局部，不用再问我改哪里。算法原理按原文运算关系绘制，工科图的结果对照保留真实原图，非结果区用示意。不另加未指定的显微图或数据图，图内不加来源或说明性页脚。工艺参数、测试结果和数据只标必要内容。
 当我说“重新开始流程”，只保留科学路线及依据。四项分别重新查文献。建模感未定时请主动找三张文献图，我可以选其中一张或另贴参考图，不列预设画风。每轮把全部候选参考图放进一张总览图，让我看图选画法。
 每张图只选一套布局，不混用其他候选的排法。示意画风统一。先分析整体视觉关系。指定建模参考时，先把参考局部和原创局部小样并排给我看。涉及多种搭配时做组合小样，我确认后再画整图。只借建模感时，保留已定的示意表达、具体设计、布局与配色。整图小样与适用的整图参考同宽对照。换色先用位图试，定稿后更新对应源图层。
 ```
@@ -281,9 +283,9 @@
 | 02　确定视觉依据 | 按四方面匹配度筛选整图与局部参考。独立构图另找三篇文献，单选一套布局。重开时四项各自查图，每幅只说可借鉴的画法。 |
 | 03　分轮确认 | 依次确认构图布局、建模感、示意图表达方式、示意图设计。聊天和问题框同等有效，只补未定项。 |
 | 04　核实材料画法与配色 | 对照原文复核形态、分布、连接和图例。分析整体视觉关系，按信息含义和辨识度配色。 |
-| 05　制作小样 | 从首稿起逐支设计箭头。指定参考质感时先看局部或组合小样，确认后再画整图。与适用参考同宽对照，核对结果区原图和指定附图。 |
+| 05　制作小样 | 首轮生图即用固定箭头，示意图和箭头尽量避开青色系。指定参考质感时先看局部或组合小样，确认后再画整图。与适用参考同宽对照，核对结果区原图和指定附图。 |
 | 06　绘制与合成 | 纯平面优先用 Illustrator，伪三维和三维用 Blender 建模渲染。混合图按部位制作，文字、图例和箭头保持可编辑。 |
-| 07　核对与交付 | 核对结果区的原图与裁片，局部修改后叠图复核，按指定格式交付。矢量图默认保留可编辑 .ai 和成品 PNG。需要交付 Blender 工程时才按批归档。 |
+| 07　核对与交付 | 复核原理、结果原件与裁片，检查画幅内没有多余图注。局部修改后叠图复核，按指定格式交付。矢量图默认保留可编辑 .ai 和成品 PNG。需要交付 Blender 工程时才按批归档。 |
 
 **示意图设计可以借鉴，绘制时会主动微调局部。** 选定设计后，保留整体方案与科学关系，自行调整局部取景、细节取舍或非关键构件的画法。无需你再指定改哪里。小样和交付前并排对照，忽略文字与颜色后仍应看得出区别。不为求差异改动材料形貌、工艺关系或实测图。详见[示意图设计与复查](skills/blender-ps-scientific-illustration-skill/references/04-layouts.md)。
 
@@ -327,7 +329,7 @@
 - [布光与分层合成](skills/blender-ps-scientific-illustration-skill/references/compositing.md)　锁定机位、控制高光、分离接触影、处理遮罩与可编辑标注。
 - [常见绘图问题](skills/blender-ps-scientific-illustration-skill/references/recipes.md)　检查薄膜剥离、颗粒内部、局部取样、装置光路和多状态对照。
 
-- [可编辑箭头](skills/blender-ps-scientific-illustration-skill/scripts/flow_arrow.jsx)　用 Illustrator 绘制可调整的流程箭头。
+- [可编辑箭头](skills/blender-ps-scientific-illustration-skill/scripts/flow_arrow.jsx)　在 Illustrator 中调用固定样式，或使用 [SVG 导出工具](skills/blender-ps-scientific-illustration-skill/scripts/arrow_svg.cjs) 生成同款箭头。
 - [改稿对照](skills/blender-ps-scientific-illustration-skill/scripts/revision_proof.py)　对比两版图像，检查指定区域以外是否有像素变化。
 
 ## 许可
